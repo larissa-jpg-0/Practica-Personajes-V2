@@ -1,0 +1,2 @@
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\Practica GenPersonajes V2\Practica-Personajes-V2\genpersonajes-v2\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\laris\OneDrive\Escritorio\Progra Orientada a Objetos\Practica GenPersonajes V2\Practica-Personajes-V2\genpersonajes-v2\obj\Debug\net10.0-windows\genpersonajes-v2_MarkupCompile.cache

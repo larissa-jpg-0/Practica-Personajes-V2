@@ -1,0 +1,55 @@
+﻿using System.Text;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+
+namespace genpersonajes_v2;
+
+/// <summary>
+/// Interaction logic for MainWindow.xaml
+/// </summary>
+public partial class MainWindow : Window
+{
+public MainWindow()
+{
+InitializeComponent();
+}
+private void BtnGenerar_Click(object sender, RoutedEventArgs e)
+{
+string nombre = txtNombre.Text;
+ComboBoxItem item =
+(ComboBoxItem)cmbClase.SelectedItem;
+string clase = item.Content.ToString();
+StringBuilder habilidades =
+new StringBuilder();
+if (chkEspada.IsChecked == true)
+habilidades.AppendLine("- Espada");
+if (chkMagia.IsChecked == true)
+habilidades.AppendLine("- Magia");
+switch (clase)
+{
+case "Guerrero":
+imgPersonaje.Source =
+new BitmapImage(
+new Uri("Images/guerrera karyme.jpeg",
+UriKind.Relative));
+break;
+case "Mago":
+imgPersonaje.Source =
+new BitmapImage(
+new Uri("Images/mago milo.jpeg",
+UriKind.Relative));
+break;
+}
+txtResultado.Text =
+$"Nombre: {nombre}\n" +
+$"Clase: {clase}\n" +
+$"Habilidades:\n{habilidades}";
+}
+}
