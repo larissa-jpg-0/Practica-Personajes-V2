@@ -19,6 +19,7 @@
 <ComboBoxItem Content="Arquero"/>
 <ComboBoxItem Content="Chef"/>
 <ComboBoxItem Content="Ratita"/>
+<ComboBoxItem Content="Garabato"/>
 
 </ComboBox>
 <CheckBox x:Name="chkEspada"
@@ -31,6 +32,8 @@ Content="Arco"/>
 Content="Sarten"/>
 <CheckBox x:Name="chkSalto"
 Content="Salto"/>
+<CheckBox x:Name="chkEmote"
+Content="Emote"/>
 
 <Button Content="Generar"
 Click="BtnGenerar_Click"/>

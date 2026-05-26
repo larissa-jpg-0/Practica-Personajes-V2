@@ -39,6 +39,8 @@ if (chkSarten.IsChecked == true)
 habilidades.AppendLine("- Sartén");
 if (chkSalto.IsChecked == true)
 habilidades.AppendLine("- Salto");
+if (chkEmote.IsChecked == true)
+habilidades.AppendLine("- Se enoja o algo, digo, mírenlo que enojadito");
 switch (clase)
 {
 case "Guerrero":
@@ -69,11 +71,19 @@ new Uri("Images/chef_fonsi.jpeg",
 UriKind.Relative));
 break;
 
+
 case "Ratita":
 imgPersonaje.Source =
 new BitmapImage(
 new Uri("https://t3.ftcdn.net/jpg/05/61/86/00/360_F_561860070_PcNC98UbL7FVHyqLfl0tM2eMz0vlOrSQ.jpg",
 UriKind.Absolute));
+break;
+
+case "Garabato":
+imgPersonaje.Source =
+new BitmapImage(
+new Uri("Images/Garabato.png",
+UriKind.Relative));
 break;
 
 default:

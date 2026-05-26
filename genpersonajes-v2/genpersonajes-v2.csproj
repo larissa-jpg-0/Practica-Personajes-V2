@@ -14,6 +14,8 @@
 <Resource Include="Images\mago_milo.jpeg" />
 <Resource Include="Images\arquera_chel.jpeg" />
 <Resource Include="Images\chef_fonsi.jpeg" />
+<Resource Include="Images\Garabato.png" />
+
 </ItemGroup>
 
 </Project>

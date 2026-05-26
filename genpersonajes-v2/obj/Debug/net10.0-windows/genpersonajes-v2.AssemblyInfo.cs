@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("genpersonajes-v2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+64564c38c5e7a5c0256d780dc633e997302ab750")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb2394003d82ea83c95d99d0b1ba894e3bcefc18")]
 [assembly: System.Reflection.AssemblyProductAttribute("genpersonajes-v2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("genpersonajes-v2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
