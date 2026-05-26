@@ -8,12 +8,6 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         
-        <Window x:Class="WpfIntro.MainWindow"
-xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-Title="Generador de Personajes"
-Height="700"
-Width="450">
 <ScrollViewer>
 <StackPanel Margin="20">
 <TextBlock Text="Nombre del personaje:"/>
@@ -36,7 +30,7 @@ Height="200"/>
 <TextBlock x:Name="txtResultado"/>
 </StackPanel>
 </ScrollViewer>
-</Window>
+
 
     </Grid>
 </Window>

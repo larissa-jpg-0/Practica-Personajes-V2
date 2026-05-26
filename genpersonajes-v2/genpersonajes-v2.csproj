@@ -10,8 +10,8 @@
   </PropertyGroup>
 
 <ItemGroup>
-<Resource Include="Images\guerrera karyme.jpeg" />
-<Resource Include="Images\mago milo.jpeg" />
+<Resource Include="Images\guerrera_karyme.jpeg" />
+<Resource Include="Images\mago_milo.jpeg" />
 </ItemGroup>
 
 </Project>

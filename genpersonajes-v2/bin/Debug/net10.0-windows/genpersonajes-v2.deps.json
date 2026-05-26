@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "genpersonajes-v2/1.0.0": {
+        "runtime": {
+          "genpersonajes-v2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "genpersonajes-v2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

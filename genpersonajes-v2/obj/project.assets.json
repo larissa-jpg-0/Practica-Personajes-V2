@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\laris\\OneDrive\\Escritorio\\Progra Orientada a Objetos\\Practica GenPersonajes V2\\Practica-Personajes-V2\\genpersonajes-v2\\genpersonajes-v2.csproj",
+      "projectUniqueName": "c:\\Users\\laris\\OneDrive\\Escritorio\\Progra Orientada a Objetos\\Practica GenPersonajes V2\\Practica-Personajes-V2\\genpersonajes-v2\\genpersonajes-v2.csproj",
       "projectName": "genpersonajes-v2",
-      "projectPath": "C:\\Users\\laris\\OneDrive\\Escritorio\\Progra Orientada a Objetos\\Practica GenPersonajes V2\\Practica-Personajes-V2\\genpersonajes-v2\\genpersonajes-v2.csproj",
+      "projectPath": "c:\\Users\\laris\\OneDrive\\Escritorio\\Progra Orientada a Objetos\\Practica GenPersonajes V2\\Practica-Personajes-V2\\genpersonajes-v2\\genpersonajes-v2.csproj",
       "packagesPath": "C:\\Users\\laris\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\laris\\OneDrive\\Escritorio\\Progra Orientada a Objetos\\Practica GenPersonajes V2\\Practica-Personajes-V2\\genpersonajes-v2\\obj\\",
+      "outputPath": "c:\\Users\\laris\\OneDrive\\Escritorio\\Progra Orientada a Objetos\\Practica GenPersonajes V2\\Practica-Personajes-V2\\genpersonajes-v2\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\laris\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -37,14 +38,22 @@ switch (clase)
 case "Guerrero":
 imgPersonaje.Source =
 new BitmapImage(
-new Uri("Images/guerrera karyme.jpeg",
+new Uri("Images/guerrera_karyme.jpeg",
 UriKind.Relative));
 break;
+
 case "Mago":
 imgPersonaje.Source =
 new BitmapImage(
-new Uri("Images/mago milo.jpeg",
+new Uri("Images/mago_milo.jpeg",
 UriKind.Relative));
+break;
+
+default:
+imgPersonaje.Source = new BitmapImage(
+new Uri("https://i.scdn.co/image/ab67616d00001e02e27ec71c111b88de91a51600", 
+UriKind.Absolute));
+MessageBox.Show("Clase no reconocida. Mostrando imagen por defecto.");
 break;
 }
 txtResultado.Text =
