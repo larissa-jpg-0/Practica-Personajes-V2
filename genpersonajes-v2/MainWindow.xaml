@@ -17,11 +17,21 @@
 <ComboBoxItem Content="Guerrero"/>
 <ComboBoxItem Content="Mago"/>
 <ComboBoxItem Content="Arquero"/>
+<ComboBoxItem Content="Chef"/>
+<ComboBoxItem Content="Ratita"/>
+
 </ComboBox>
 <CheckBox x:Name="chkEspada"
 Content="Espada"/>
 <CheckBox x:Name="chkMagia"
 Content="Magia"/>
+<CheckBox x:Name="chkArco"
+Content="Arco"/>
+<CheckBox x:Name="chkSarten"
+Content="Sarten"/>
+<CheckBox x:Name="chkSalto"
+Content="Salto"/>
+
 <Button Content="Generar"
 Click="BtnGenerar_Click"/>
 <Image x:Name="imgPersonaje"

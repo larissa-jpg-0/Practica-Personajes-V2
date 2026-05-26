@@ -33,6 +33,12 @@ if (chkEspada.IsChecked == true)
 habilidades.AppendLine("- Espada");
 if (chkMagia.IsChecked == true)
 habilidades.AppendLine("- Magia");
+if (chkArco.IsChecked == true)
+habilidades.AppendLine("- Arco");
+if (chkSarten.IsChecked == true)
+habilidades.AppendLine("- Sartén");
+if (chkSalto.IsChecked == true)
+habilidades.AppendLine("- Salto");
 switch (clase)
 {
 case "Guerrero":
@@ -47,6 +53,27 @@ imgPersonaje.Source =
 new BitmapImage(
 new Uri("Images/mago_milo.jpeg",
 UriKind.Relative));
+break;
+
+case "Arquero":
+imgPersonaje.Source =
+new BitmapImage(
+new Uri("Images/arquera_chel.jpeg",
+UriKind.Relative));
+break;
+
+case "Chef":
+imgPersonaje.Source =
+new BitmapImage(
+new Uri("Images/chef_fonsi.jpeg",
+UriKind.Relative));
+break;
+
+case "Ratita":
+imgPersonaje.Source =
+new BitmapImage(
+new Uri("https://t3.ftcdn.net/jpg/05/61/86/00/360_F_561860070_PcNC98UbL7FVHyqLfl0tM2eMz0vlOrSQ.jpg",
+UriKind.Absolute));
 break;
 
 default:
